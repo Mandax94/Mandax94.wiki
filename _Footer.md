@@ -1,0 +1,1 @@
+All information in the Earth
