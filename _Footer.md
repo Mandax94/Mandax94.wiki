@@ -1,1 +1,1 @@
-All information in the Earth
+Free net information 
